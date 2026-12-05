@@ -1,0 +1,68 @@
+/*
+  ITD110 Zen Garden Project
+  Your name:Simon Wagner
+  Your design concept (one sentence):The Odyssey 
+
+  All of your CSS goes in this file.
+*/
+:root {
+	--obsidian: #080706;
+	--ancient-wine: #301310;
+	--antique-gold: #C9A45C;
+	--parchment: #EBD8AD;
+	--bronze: #927044;
+
+    --font-display: 'Cinzel Decorative', Georgia, serif;
+    --font-heading: 'Cinzel', Georgia, serif;
+    --font-body: 'Lora',Georgia, serif;
+    
+    --font-body-size: 1rem;
+    --font-body-height: 1.6;
+
+    --ornate-border: 2px solid var(--antique-gold);
+    --ornate-shadow: 0 0 8px rgba(201, 164, 92, 0.2);
+    --antique-filter: sepia(85%) saturate(70%) contrast(115%);
+}
+body {
+    background-color: var(--obsidian);
+    color: var(--antique-gold);
+    font-family: var(--font-body);
+    font-size: var(--font-body-size);
+    line-height: var(--font-body-height);
+}
+
+#site-header {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-areas:
+    "utility utility";
+    "branding main";
+    align-items: center;
+}
+
+#utility-nav ul {
+    font-family: var(--font-heading);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 100px;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0.5rem 1rem;
+    margin: 0;
+}
+
+#utility-nav {
+    grid-area: utility;
+    background-color: var(--ancient-wine);
+    padding: 0.4rem 1rem;
+}
+
+#utility-nav a {
+    color: var(--antique-gold);
+    padding: 0rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
