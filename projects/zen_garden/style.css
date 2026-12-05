@@ -1,21 +1,24 @@
 /*
   ITD110 Zen Garden Project
-  Your name:Simon Wagner
-  Your design concept (one sentence):The Odyssey 
+  Your name:
+  Your design concept (one sentence): A colorful, retro Atomic Age website inspired by vintage science-fiction movie posters and classic comic books, 
+  combining dramatic artwork and typography with an organized, accessible school website.
 
   All of your CSS goes in this file.
 */
+
 :root {
-	--obsidian: #080706;
-	--ancient-wine: #301310;
-	--antique-gold: #C9A45C;
-	--parchment: #EBD8AD;
-	--bronze: #927044;
+    --obsidian: #080706;
+    --lemon-chiffon: #FFFACD;
+    --ancient-wine: #301310;
+    --antique-gold: #C9A45C;
+    --parchment: #EBD8AD;
+    --bronze: #927044;
 
     --font-display: 'Cinzel Decorative', Georgia, serif;
     --font-heading: 'Cinzel', Georgia, serif;
-    --font-body: 'Lora',Georgia, serif;
-    
+    --font-body: 'Lora', Georgia, serif;
+
     --font-body-size: 1rem;
     --font-body-height: 1.6;
 
@@ -23,46 +26,114 @@
     --ornate-shadow: 0 0 8px rgba(201, 164, 92, 0.2);
     --antique-filter: sepia(85%) saturate(70%) contrast(115%);
 }
+
+aside {
+  color: var(--ancient-wine);
+}
+
 body {
-    background-color: var(--obsidian);
-    color: var(--antique-gold);
-    font-family: var(--font-body);
-    font-size: var(--font-body-size);
-    line-height: var(--font-body-height);
-}
-
-#site-header {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    grid-template-areas:
-    "utility utility";
-    "branding main";
-    align-items: center;
-}
-
-#utility-nav ul {
-    font-family: var(--font-heading);
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    gap: 100px;
-    flex-wrap: wrap;
-    list-style: none;
-    padding: 0.5rem 1rem;
-    margin: 0;
+  background-color: var(--lemon-chiffon);
+  color: var(--antique-gold);
+  font-family: var(--font-body);
+  font-size: var(--font-body-size);
+  line-height: var(--font-body-height);
 }
 
 #utility-nav {
     grid-area: utility;
     background-color: var(--ancient-wine);
     padding: 0.4rem 1rem;
+    ul { 
+      font-family: var(--font-heading);
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      gap: 100px;
+      flex-wrap: wrap; 
+      list-style: none;
+      padding: 0.5rem 1rem;
+      margin: 0;  
+    }
+     a {
+      color: var(--antique-gold);
+      padding: 0rem;
+      text-decoration: none;
+      text-transform: uppercase;
+      font-size: 1.1rem;
+      letter-spacing: 1px;
+    }
 }
 
-#utility-nav a {
-    color: var(--antique-gold);
-    padding: 0rem;
-    text-decoration: none;
-    text-transform: uppercase;
-    font-size: 1.1rem;
-    letter-spacing: 1px;
+#utility-nav a:hover,
+#utility-nav a:focus-visible {
+    color: var(--vintage-paper);
+    text-shadow: 0 0 20px var(--ancient-wine);   
+}
+#site-header {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-areas:
+    "utility utility"
+    "branding main";
+  align-items: center;
+}
+#branding {
+  grid-area: branding;
+  padding: 0.4rem 0.75rem;
+}
+
+#branding img {
+    background-color: var(--lemon-chiffon);
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+}
+
+#main-nav {
+    grid-area: main;
+    background-color: var(--ancient-wine);
+    padding: 0.4rem 1rem;
+}
+
+#main-nav .menu {
+    font-family: var(--font-heading);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    .menu-item {
+      position: relative;
+      a {
+          color: var(--vintage-paper);
+      }
+    }
+    .submenu {
+      font-family: var(--font-body);
+      display: none;      
+      list-style: none;
+      margin: 0;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      z-index: 10;
+      background-color: var(--sunburst-yellow);
+      border: var(--comic-border);
+      box-shadow: var(--comic-shadow);
+      padding: 7px;
+      min-width: 12rem;
+      a {
+        display: block;
+        background-color: var(--vintage-paper);
+        color: var(--midnight-ink);
+        border: var(--comic-border);
+        padding: 10px;
+        margin-bottom: 1rem;
+        text-decoration-line: none;
+        font-family: var(--font-body);
+        font-weight: 700;
+      }
+    }
 }
