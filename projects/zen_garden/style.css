@@ -26,7 +26,14 @@
     --ornate-shadow: 0 0 8px rgba(201, 164, 92, 0.2);
     --antique-filter: sepia(85%) saturate(70%) contrast(115%);
 }
-
+h1 {
+  font-size: clamp(1.75rem, 4vw, 3rem);
+}
+img, video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
 aside {
   color: var(--ancient-wine);
 }
@@ -96,7 +103,18 @@ body {
     background-color: var(--ancient-wine);
     padding: 0.4rem 1rem;
 }
+@media (max-width: 600px) {
+  .menu {
+    flex-direction: column; /* Stacks logo on top of links */
+    gap: 1rem;
+  }
 
+  .submenu {
+    flex-wrap: wrap; /* Lets links wrap onto a second line if needed */
+    justify-content: center;
+    gap: 1rem;
+  }
+}
 #main-nav .menu {
     font-family: var(--font-heading);
     display: flex;
