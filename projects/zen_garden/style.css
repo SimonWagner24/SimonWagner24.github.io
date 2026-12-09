@@ -331,8 +331,96 @@ img {
   display: flex;
   align-items: bottom;
   gap: 0.75rem;
-  color: var(--ancient-wine);
+  font-weight: bold;
   background-color: var(--antique-gold);
   border-left: 4px solid var(--ancient-wine);
   border-radius: 8px;
+}
+#school-contact {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  background-color: var(--ancient-wine);
+  color: var(--antique-gold);
+  padding: 40px 24px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+#school-contact p {
+  margin: 0;
+}
+#district-contact {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 50px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+#district-contact p {
+  margin: 0;
+}
+.site-footer {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 25px 50px;
+  background-color: #eaf0f3;
+  padding: 40px 10%;
+  line-height: 1.5;
+}
+
+#legal {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+}
+
+#legal p {
+  margin: 0 0 20px;
+}
+
+#social {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: start;
+}
+
+#social a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #0a5ca8;
+}
+
+#social img {
+  width: 20px;
+  height: 20px;
+  filter: brightness(0) invert(1);
+}
+
+#footer-nav {
+  grid-column: 2;
+  grid-row: 2;
+  text-align: right;
+}
+
+#footer-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#footer-nav li {
+  margin-bottom: 10px;
+}
+
+#footer-nav a {
+  color: var(--ancient-wine);
 }
