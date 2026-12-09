@@ -1,8 +1,7 @@
 /*
   ITD110 Zen Garden Project
   Your name:
-  Your design concept (one sentence): A colorful, retro Atomic Age website inspired by vintage science-fiction movie posters and classic comic books, 
-  combining dramatic artwork and typography with an organized, accessible school website.
+  Your design concept (one sentence): An odyssey inspired concept using colors like ancient wine, antique gold, and lemon chiffon. I wanted to do this because it is not too complicated of a style, but it also look appealing and with the new Odessy movie, many people including 8th praders might like it.
 
   All of your CSS goes in this file.
 */
@@ -105,12 +104,12 @@ body {
 }
 @media (max-width: 600px) {
   .menu {
-    flex-direction: column; /* Stacks logo on top of links */
+    flex-direction: column;
     gap: 1rem;
   }
 
   .submenu {
-    flex-wrap: wrap; /* Lets links wrap onto a second line if needed */
+    flex-wrap: wrap;
     justify-content: center;
     gap: 1rem;
   }
@@ -160,8 +159,27 @@ body {
 #main-nav .menu-item:is(:hover,:focus-within,:focus-visible) .submenu{
   display: block;
 }
+@media (max-width: 700px) {
+  section#hero {
+    display: block;
+    aspect-ratio: auto;
+    overflow: visible;
+    margin: 0.5rem;
+  }
 
-#hero {
+  #hero .hero-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    grid-area: auto;
+    object-fit: contain;
+  }
+
+  #hero .hero-text {
+    position: relative;
+    padding: 1.25rem;
+  }
+}#hero {
   display: grid;
   grid-template-areas: "poster";
   aspect-ratio: 16 / 9;
@@ -172,6 +190,13 @@ body {
     margin: 0;
     line-height: 1;
     font-weight: 400;
+.hero-image {
+  background-image: 
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.75)),
+    url('hero.jpg');
+  background-size: cover;
+  background-position: 70% center;
+}
 
     .hero-title {
         display: block;
