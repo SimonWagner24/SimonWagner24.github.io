@@ -33,7 +33,7 @@ aside {
 
 body {
   background-color: var(--lemon-chiffon);
-  color: var(--antique-gold);
+  color: var(--ancient-wine);
   font-family: var(--font-body);
   font-size: var(--font-body-size);
   line-height: var(--font-body-height);
@@ -92,6 +92,7 @@ body {
 
 #main-nav {
     grid-area: main;
+    color: var(--antique-gold);
     background-color: var(--ancient-wine);
     padding: 0.4rem 1rem;
 }
@@ -100,7 +101,7 @@ body {
     font-family: var(--font-heading);
     display: flex;
     flex-direction: row;
-    justify-content: space-evenly;
+    justify-content: space-around;
     list-style: none;
     padding: 0;
     margin: 0;
@@ -119,7 +120,7 @@ body {
       top: 100%;
       left: 0;
       z-index: 10;
-      background-color: var(--sunburst-yellow);
+      background-color: var(--ancient-wine);
       border: var(--comic-border);
       box-shadow: var(--comic-shadow);
       padding: 7px;
@@ -203,9 +204,9 @@ body {
     padding: 2rem;
   }
   .button {
-    display: inline-block;
-    background-color: var(--obsidian;
-    color: var(--midnight-ink);
+    display: flex;
+    background-color: var(--ancient-wine);
+    color: var(--antique-gold);
     border: var(--comic-border);
     box-shadow: var(--comic-shadow);
     padding: 0.75rem 1.25rem;
@@ -236,12 +237,26 @@ body {
     pointer-events: none;
     z-index: 2;
 }
-
-#button {
-    display: grid;
-    grid-area: 
-
-    background-color: var(--ancient-wine);
-    color: var(--lemon-chiffon);
-
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.card {
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: var(--ancient-wine);
+  color: var(--antique-gold);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+.card h3 a {
+  background-color: var(--lemon-chiffon);
+  color: var(--obsidian);
+  padding: 8px 12px;
+  border-radius: 4px;
 }
